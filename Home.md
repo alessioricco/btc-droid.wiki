@@ -9,3 +9,6 @@ List of libraries and resources used for this demo app
 [Stock market UI](https://www.behance.net/gallery/1132109/Stock-Market-UI)
 
 ### Typography
+
+### Data
+[CoinDesk API](http://www.coindesk.com/api/)
