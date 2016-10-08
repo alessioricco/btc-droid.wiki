@@ -4,7 +4,7 @@ List of libraries and resources used for this demo app
 
 ### Libraries
 [AutoFit text view](https://github.com/grantland/android-autofittextview)
-
+[Hello charts](https://github.com/lecho/hellocharts-android)
 ### UI and graphic design
 [Stock market UI](https://www.behance.net/gallery/1132109/Stock-Market-UI)
 
