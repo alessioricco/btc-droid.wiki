@@ -14,3 +14,6 @@ List of libraries and resources used for this demo app
 
 ### Data
 [CoinDesk API](http://www.coindesk.com/api/)
+
+### Feeds
+[Bitcoin Charts](https://bitcoincharts.com/about/markets-api/)
