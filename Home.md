@@ -9,6 +9,7 @@ List of libraries and resources used for this demo app
 
 ### UI and graphic design
 [Stock market UI](https://www.behance.net/gallery/1132109/Stock-Market-UI)
+[Feature Graphics Generator](http://www.norio.be/android-feature-graphic-generator/)
 
 ### Typography
 
@@ -17,3 +18,4 @@ List of libraries and resources used for this demo app
 
 ### Feeds
 [Bitcoin Charts](https://bitcoincharts.com/about/markets-api/)
+
