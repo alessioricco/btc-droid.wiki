@@ -6,6 +6,7 @@ List of libraries and resources used for this demo app
 * [AutoFit text view](https://github.com/grantland/android-autofittextview)
 * [Hello charts](https://github.com/lecho/hellocharts-android)
 * [Storo cache](https://github.com/lowlevel-studios/storo)
+* [Progress](https://github.com/DmitryMalkovich/circular-with-floating-action-button/releases/tag/v1.6)
 
 ### UI and graphic design
 * [Stock market UI](https://www.behance.net/gallery/1132109/Stock-Market-UI)
