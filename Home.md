@@ -21,3 +21,5 @@ List of libraries and resources used for this demo app
 ### Feeds
 [Bitcoin Charts](https://bitcoincharts.com/about/markets-api/)
 
+### Testing
+[Robolectric](http://robolectric.org/getting-started/)
