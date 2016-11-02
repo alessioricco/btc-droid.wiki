@@ -24,3 +24,4 @@ List of libraries and resources used for this demo app
 ### Testing
 [Robolectric](http://robolectric.org/getting-started/)
 [AssertJ] (http://joel-costigliola.github.io/assertj/assertj-core-quick-start.html)
+[Mockito] (http://site.mockito.org/)
