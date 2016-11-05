@@ -22,6 +22,7 @@ List of libraries and resources used for this demo app
 [Bitcoin Charts](https://bitcoincharts.com/about/markets-api/)
 
 ### Testing
-[Robolectric](http://robolectric.org/getting-started/)
-[AssertJ] (http://joel-costigliola.github.io/assertj/assertj-core-quick-start.html)
-[Mockito] (http://site.mockito.org/)
+* [Robolectric](http://robolectric.org/getting-started/)
+* [AssertJ] (http://joel-costigliola.github.io/assertj/assertj-core-quick-start.html)
+* [Mockito] (http://site.mockito.org/)
+* [MockWebServer] (https://github.com/square/okhttp/tree/master/mockwebserver)
